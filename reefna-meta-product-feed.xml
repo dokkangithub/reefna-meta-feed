@@ -4,7 +4,7 @@
     <title>Reefna Food – Meta Product Feed</title>
     <link>https://reefnafood.com</link>
     <description>Reefna Food product catalog for Meta/Facebook and Instagram</description>
-    <lastBuildDate>Sat, 28 Nov 2026 07:43:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:58:20 +0000</lastBuildDate>
     <item>
       <g:id>shopify_EG_15563407425629_68132394205277</g:id>
       <g:item_group_id>shopify_EG_15563407425629</g:item_group_id>
@@ -351,32 +351,6 @@
       <g:brand>Reefna food</g:brand>
     </item>
     <item>
-      <g:id>shopify_EG_8152810717277_44519148945501</g:id>
-      <g:item_group_id>shopify_EG_8152810717277</g:item_group_id>
-      <g:title>Gang Sharing</g:title>
-      <g:description>FD Strawberry with Hazelnut Cream 300g FD Mango with Hazelnut Chocolate 270g Egyptian Delights 70g Mixed Nuts 300g</g:description>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:price>2250.00 EGP</g:price>
-      <g:sale_price>1950.00 EGP</g:sale_price>
-      <g:link>https://reefnafood.com/products/gang-sharing-x2?variant=44519148945501</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/BAEA5D86-D9F6-43F0-8C01-3A56866467B3.jpg?v=1784207835</g:image_link>
-      <g:brand>Reefna food</g:brand>
-    </item>
-    <item>
-      <g:id>shopify_EG_8152732368989_44518901809245</g:id>
-      <g:item_group_id>shopify_EG_8152732368989</g:item_group_id>
-      <g:title>Healthy Breakfast</g:title>
-      <g:description>Citrus Blossom Honey 800g Mixed Nuts 300g Granola with Nuts Granola with FD Nuts</g:description>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:price>1300.00 EGP</g:price>
-      <g:sale_price>1100.00 EGP</g:sale_price>
-      <g:link>https://reefnafood.com/products/honey-x1?variant=44518901809245</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/CA864B5C-D04D-49D1-BC4C-2ECF72F595EB.jpg?v=1784208049</g:image_link>
-      <g:brand>Reefna food</g:brand>
-    </item>
-    <item>
       <g:id>shopify_EG_7868793978973_43181916291165</g:id>
       <g:item_group_id>shopify_EG_7868793978973</g:item_group_id>
       <g:title>Freeze Dried Pineapple pieces – 50g</g:title>
@@ -431,32 +405,6 @@
       <g:link>https://reefnafood.com/products/fru-dip-freeze-dried-strawberry-with-strawberry-spread?variant=44602863353949</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/A89A7B53-5244-42D3-B1BB-CC9B5AC96D0A.jpg?v=1783946885</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/92E8F836-7874-47E3-B5CA-5D9466AFBF81.jpg?v=1783883820</g:additional_image_link>
-      <g:brand>Reefna food</g:brand>
-    </item>
-    <item>
-      <g:id>shopify_EG_8152751210589_44518923403357</g:id>
-      <g:item_group_id>shopify_EG_8152751210589</g:item_group_id>
-      <g:title>Snacks Time</g:title>
-      <g:description>FD Strawberry 100g FD Mango 120g Mixed Nuts 300g</g:description>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:price>1580.00 EGP</g:price>
-      <g:sale_price>1350.00 EGP</g:sale_price>
-      <g:link>https://reefnafood.com/products/breakfast-x2?variant=44518923403357</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/27D52027-680C-4A0D-8E2C-553ABD037A18.jpg?v=1784198443</g:image_link>
-      <g:brand>Reefna food</g:brand>
-    </item>
-    <item>
-      <g:id>shopify_EG_8152764022877_44518937526365</g:id>
-      <g:item_group_id>shopify_EG_8152764022877</g:item_group_id>
-      <g:title>Kids Health Kit</g:title>
-      <g:description>Honey + Nuts 900g Mixed Nuts 300g Happiness Honey for Kids 400g</g:description>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:price>1500.00 EGP</g:price>
-      <g:sale_price>1300.00 EGP</g:sale_price>
-      <g:link>https://reefnafood.com/products/breakfast-x3?variant=44518937526365</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/A1D3C277-D8D1-4187-8752-B377486C3856.jpg?v=1784208012</g:image_link>
       <g:brand>Reefna food</g:brand>
     </item>
     <item>
@@ -2182,8 +2130,8 @@
       <g:condition>new</g:condition>
       <g:price>150.00 EGP</g:price>
       <g:link>https://reefnafood.com/products/full-happiness-strawberry-whole?variant=44926451089501</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/2F841A78-80FE-4296-A49D-B10F71463922.png?v=1793550694</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/02A97533-A000-4447-AC23-2E3CA989772F.jpg?v=1788193151</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/02A97533-A000-4447-AC23-2E3CA989772F.jpg?v=1788193151</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/2F841A78-80FE-4296-A49D-B10F71463922.png?v=1793550694</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/4F127AFB-3D22-4FFE-B311-86475AE783C5.jpg?v=1784359469</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0669/1412/3869/files/freeze_dried_whole_strawberry_1.jpg?v=1754258167</g:additional_image_link>
       <g:brand>Reefna food</g:brand>
